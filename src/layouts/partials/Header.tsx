@@ -38,6 +38,8 @@ const Header = () => {
 
   const pathLocale = pathname.split("/")[1] as Locale;
   const locale: Locale = locales.includes(pathLocale) ? pathLocale : "cs";
+  const navigationButtonLabelClass =
+    locale === "cs" ? "[&>span]:normal-case" : "";
 
   const isHome = /^\/(cs|en|de|sk|mk)\/?$/.test(pathname);
 
@@ -218,7 +220,7 @@ const Header = () => {
                 link={getLocalizedUrl(navigation_button.link)}
                 label={navigation_button.label[locale]}
                 type="btn-sm"
-                className="order-1 hidden lg:hidden! sm:inline-block"
+                className={`order-1 hidden lg:hidden! sm:inline-block ${navigationButtonLabelClass}`}
                 data_aos="zoom-in-sm"
               />
             )}
@@ -301,7 +303,7 @@ const Header = () => {
               link={getLocalizedUrl(navigation_button.link)}
               label={navigation_button.label[locale]}
               type="btn-sm"
-              className="order-1 hidden lg:inline-block!"
+              className={`order-1 hidden lg:inline-block! ${navigationButtonLabelClass}`}
               data_aos="zoom-in-sm"
             />
           )}

@@ -3,6 +3,7 @@ import CustomHeading from "@/components/CustomHeading";
 import ImageFallback from "@/helpers/ImageFallback";
 import { getListPage } from "@/lib/contentParser";
 import { markdownify } from "@/lib/utils/textConverter";
+import { Fragment } from "react";
 
 type CallToActionProps = {
   locale: string;
@@ -60,7 +61,7 @@ const CallToAction = ({ locale }: CallToActionProps) => {
                     i: number,
                   ) =>
                     b.enable && (
-                      <>
+                      <Fragment key={b.link}>
                         {/* MOBILE - poziv */}
                         <CustomButton
                           link={b.link}
@@ -82,7 +83,7 @@ const CallToAction = ({ locale }: CallToActionProps) => {
                           data_aos_delay={100 + i * 50}
                           icon={b?.icon && b?.icon}
                         />
-                      </>
+                      </Fragment>
                     ),
                 )}
             </div>
