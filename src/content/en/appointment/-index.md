@@ -27,7 +27,9 @@ contact_way:
 
   - name: "Company ID"
     icon: "FaIdCard"
-    value: "IČO: 30025656"
+    value: >-
+      IČO: 30025656<br />
+      The company is registered in the Commercial Register maintained by the Municipal Court in Prague under file reference C 455152.
 
   - name: "VAT ID"
     icon: "FaFileInvoice"

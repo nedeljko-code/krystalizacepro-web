@@ -12,7 +12,7 @@ steps:
   - title: "Vyplňte údaje"
     text: "Vyplňte údaje o sobě a o konkrétním doporučovaném zákazníkovi."
   - title: "Zašlete podepsaný dokument"
-    text: "Podepsaný dokument zašlete na e-mailovou adresu doporuceni@4beton.cz."
+    text: "Podepsaný dokument zašlete na e‑mailovou adresu doporuceni@4beton.cz."
   - title: "Ověříme doporučení"
     text: "Ověříme, zda doporučení splňuje podmínky programu."
   - title: "Obdržíte potvrzenou smlouvu"

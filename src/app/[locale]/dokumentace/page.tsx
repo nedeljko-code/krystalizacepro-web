@@ -90,7 +90,7 @@ export default async function DokumentacePage({
             <div className="col-12 lg:col-6">
               <Dokumentace
                 id="prix"
-                productName="KrystalizacePRO"
+                productName="Krystalizace PRO"
                 documents={prixDocuments}
                 downloadAllHref="/documents/prix/prix-dokumentace.zip"
                 productLabel={product_label}
@@ -103,7 +103,7 @@ export default async function DokumentacePage({
             <div className="col-12 mt-8 lg:mt-0 lg:col-6">
               <Dokumentace
                 id="natrix"
-                productName="Natrix"
+                productName="NATRIX"
                 documents={natrixDocuments}
                 downloadAllHref="/documents/natrix/natrix-dokumentace.zip"
                 productLabel={product_label}

@@ -1,5 +1,5 @@
 ---
-title: "Natrix"
+title: "NATRIX"
 
 product_details:
   type: "Náter / nástrek"
@@ -35,11 +35,11 @@ other_product: "Ďalší produkt"
 
 ### Pokročilá ochrana betónových konštrukcií
 
-Natrix je moderný kryštalizačný hydroizolačný systém určený na dlhodobú ochranu betónových a železobetónových konštrukcií proti vode, vlhkosti a degradácii. Aktívne zložky prenikajú hlboko do štruktúry betónu, kde vytvárajú nerozpustné kryštály, ktoré vypĺňajú póry a mikrotrhliny.
+NATRIX je moderný kryštalizačný hydroizolačný systém určený na dlhodobú ochranu betónových a železobetónových konštrukcií proti vode, vlhkosti a degradácii. Aktívne zložky prenikajú hlboko do štruktúry betónu, kde vytvárajú nerozpustné kryštály, ktoré vypĺňajú póry a mikrotrhliny.
 
 Vďaka tejto technológii dochádza k zníženiu priepustnosti vody a zároveň k zvýšeniu odolnosti konštrukcie voči nepriaznivým vplyvom prostredia. Systém pomáha chrániť betón pred dlhodobým opotrebovaním, koróziou výstuže a znižuje riziko vzniku ďalších poškodení.
 
-Natrix je vhodný pre novostavby aj rekonštrukcie a ponúka spoľahlivé riešenie pre projekty, pri ktorých je kľúčová dlhá životnosť, vysoká odolnosť a efektívna hydroizolácia.
+NATRIX je vhodný pre novostavby aj rekonštrukcie a ponúka spoľahlivé riešenie pre projekty, pri ktorých je kľúčová dlhá životnosť, vysoká odolnosť a efektívna hydroizolácia.
 
 ### Prehľad použitia
 
@@ -51,4 +51,4 @@ Aplikácia je jednoduchá a efektívna formou náteru alebo nástreku. Aktívne 
 
 Kryštalizačná technológia poskytuje trvalú ochranu bez potreby dodatočných vrstiev. Výsledkom je zvýšená vodotesnosť, lepšia ochrana výstuže pred koróziou a predĺženie životnosti konštrukcie.
 
-Natrix predstavuje spoľahlivé riešenie na profesionálnu ochranu betónu v modernom stavebníctve.
+NATRIX predstavuje spoľahlivé riešenie na profesionálnu ochranu betónu v modernom stavebníctve.

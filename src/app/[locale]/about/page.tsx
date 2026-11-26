@@ -100,7 +100,7 @@ const About = async ({ params }: AboutPageProps) => {
                 <CustomButton
                   link={`/${locale}/${button_link.replace(/^\/+/, "")}`}
                   label={button_label}
-                  className="btn-sm! sm:btn!"
+                  className={`btn-sm! sm:btn!${locale === "cs" ? " [&>span]:normal-case" : ""}`}
                   variant="secondary"
                   icon="FaArrowRightLong"
                 />

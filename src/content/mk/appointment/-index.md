@@ -22,7 +22,9 @@ contact_way:
     value: "Пон–Пет: 8:00 – 16:00"
   - name: "IČO"
     icon: "FaIdCard"
-    value: "IČO: 30025656"
+    value: >-
+      IČO: 30025656<br />
+      Друштвото е запишано во трговскиот регистар што го води Градскиот суд во Прага, под број на предмет C 455152.
   - name: "DIČ"
     icon: "FaFileInvoice"
     value: "DIČ: CZ30025656"

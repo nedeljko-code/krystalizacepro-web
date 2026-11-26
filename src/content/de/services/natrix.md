@@ -1,5 +1,5 @@
 ---
-title: "Natrix"
+title: "NATRIX"
 
 product_details:
   type: "Beschichtung / Spritzauftrag"
@@ -35,11 +35,11 @@ other_product: "Weiteres Produkt"
 
 ### Fortschrittlicher Schutz von Betonkonstruktionen
 
-Natrix ist ein modernes kristallines Abdichtungssystem für den langfristigen Schutz von Beton- und Stahlbetonkonstruktionen vor Wasser, Feuchtigkeit und schädigenden Einflüssen. Die aktiven Bestandteile dringen tief in die Betonstruktur ein und bilden dort unlösliche Kristalle, die Poren und Mikrorisse ausfüllen.
+NATRIX ist ein modernes kristallines Abdichtungssystem für den langfristigen Schutz von Beton- und Stahlbetonkonstruktionen vor Wasser, Feuchtigkeit und schädigenden Einflüssen. Die aktiven Bestandteile dringen tief in die Betonstruktur ein und bilden dort unlösliche Kristalle, die Poren und Mikrorisse ausfüllen.
 
 Durch diese Technologie wird die Wasserdurchlässigkeit reduziert und gleichzeitig die Widerstandsfähigkeit der Konstruktion gegenüber schädlichen Umwelteinflüssen erhöht. Das System trägt dazu bei, den Beton vor langfristiger Beanspruchung und die Bewehrung vor Korrosion zu schützen und das Risiko weiterer Schäden zu reduzieren.
 
-Natrix eignet sich sowohl für Neubauten als auch für Sanierungen und bietet eine zuverlässige Lösung für Projekte, bei denen eine lange Lebensdauer, hohe Widerstandsfähigkeit und wirksame Abdichtung entscheidend sind.
+NATRIX eignet sich sowohl für Neubauten als auch für Sanierungen und bietet eine zuverlässige Lösung für Projekte, bei denen eine lange Lebensdauer, hohe Widerstandsfähigkeit und wirksame Abdichtung entscheidend sind.
 
 ### Anwendungsbereiche
 
@@ -51,4 +51,4 @@ Die Anwendung erfolgt einfach und effizient als Beschichtung oder im Spritzverfa
 
 Die Kristallisationstechnologie bietet dauerhaften Schutz ohne zusätzliche Abdichtungsschichten. Das Ergebnis sind eine erhöhte Wasserdichtheit, ein verbesserter Korrosionsschutz der Bewehrung und eine längere Lebensdauer der Konstruktion.
 
-Natrix ist eine zuverlässige Lösung für den professionellen Schutz von Beton im modernen Bauwesen.
+NATRIX ist eine zuverlässige Lösung für den professionellen Schutz von Beton im modernen Bauwesen.

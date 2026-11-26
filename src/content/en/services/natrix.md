@@ -1,5 +1,5 @@
 ---
-title: "Natrix"
+title: "NATRIX"
 
 product_details:
   type: "Coating / spray"
@@ -26,11 +26,11 @@ other_product: "Other product"
 
 ### Advanced protection for concrete structures
 
-Natrix is a modern crystalline waterproofing system designed for long-term protection of concrete and reinforced concrete structures against water, moisture and degradation. Its active components penetrate deep into the concrete structure, where they form insoluble crystals that fill pores and microcracks.
+NATRIX is a modern crystalline waterproofing system designed for long-term protection of concrete and reinforced concrete structures against water, moisture and degradation. Its active components penetrate deep into the concrete structure, where they form insoluble crystals that fill pores and microcracks.
 
 This technology reduces water permeability while increasing the structure's resistance to adverse environmental conditions. The system helps protect concrete against long-term deterioration and reinforcement corrosion while reducing the risk of further damage.
 
-Natrix is suitable for both new construction and renovation projects and provides a reliable solution wherever long service life, high durability and effective waterproofing are essential.
+NATRIX is suitable for both new construction and renovation projects and provides a reliable solution wherever long service life, high durability and effective waterproofing are essential.
 
 ### Applications
 
@@ -42,4 +42,4 @@ Application is simple and efficient using either a roller or spray equipment. Th
 
 Crystalline technology provides permanent protection without the need for additional waterproofing layers. The result is increased watertightness, improved protection of reinforcement against corrosion and an extended service life of the structure.
 
-Natrix provides a reliable solution for professional concrete protection in modern construction.
+NATRIX provides a reliable solution for professional concrete protection in modern construction.

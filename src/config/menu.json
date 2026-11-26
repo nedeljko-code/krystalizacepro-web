@@ -72,11 +72,11 @@
       },
       "children": [
         {
-          "name": "KrystalizacePRO",
+          "name": "Krystalizace PRO",
           "url": "/services/prix"
         },
         {
-          "name": "Natrix",
+          "name": "NATRIX",
           "url": "/services/natrix"
         }
       ]

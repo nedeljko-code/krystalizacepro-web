@@ -27,7 +27,9 @@ contact_way:
 
   - name: "IČO"
     icon: "FaIdCard"
-    value: "IČO: 30025656"
+    value: >-
+      IČO: 30025656<br />
+      Spoločnosť je zapísaná v obchodnom registri vedenom Mestským súdom v Prahe, sp. zn. C 455152.
 
   - name: "DIČ"
     icon: "FaFileInvoice"

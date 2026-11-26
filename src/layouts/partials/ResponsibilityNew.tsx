@@ -104,15 +104,13 @@ const ResponsibilityNew = ({ locale }: ResponsibilityNewProps) => {
               >
                 <div className="mb-2 flex items-center gap-3">
                   {job.icon === "cz" ? (
-                    <span className="flex h-4 w-4 shrink-0 items-center justify-center overflow-hidden rounded-full">
-                      <ImageFallback
-                        src="/images/icons/cz.svg"
-                        alt=""
-                        width={16}
-                        height={16}
-                        className="h-full w-full object-cover"
-                      />
-                    </span>
+                    <ImageFallback
+                      src="/images/flags/cz.svg"
+                      alt=""
+                      width={27}
+                      height={18}
+                      className="h-[18px] w-[27px] shrink-0"
+                    />
                   ) : (
                     <ShieldCheck
                       className="h-5 w-5 shrink-0 text-white"

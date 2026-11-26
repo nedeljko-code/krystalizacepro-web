@@ -22,7 +22,9 @@ contact_way:
     value: "Mo–Fr: 8:00 – 16:00"
   - name: "IČO"
     icon: "FaIdCard"
-    value: "IČO: 30025656"
+    value: >-
+      IČO: 30025656<br />
+      Die Gesellschaft ist im Handelsregister beim Stadtgericht Prag unter dem Aktenzeichen C 455152 eingetragen.
   - name: "DIČ"
     icon: "FaFileInvoice"
     value: "DIČ: CZ30025656"
